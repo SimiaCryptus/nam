@@ -87,7 +87,7 @@ makes the whole thing trustworthy.
 Several consequences fall out of the "numbers are machines" stance that are worth
 dwelling on, because they are where the idea earns its keep.
 
-### 1. Addition is secretly hard — and there's a fix.
+### 1. Addition is secretly hard — and there's a fix
 
 Here is a puzzle that most people never notice: what is the first digit of
 `0.4999... + 0.5000...`? You _cannot_ know it from any finite amount of looking,
@@ -98,7 +98,7 @@ makes addition local again, and the machine can commit to digits with bounded
 look-ahead. It's a lovely example of a "bug" in our everyday notation that only
 becomes visible when you try to make it _run_.
 
-### 2. Some numbers are cleaner than others.
+### 2. Some numbers are cleaner than others
 
 The p-adic numbers — an alternate number system beloved by number theorists — turn
 out to be _easier_ machines than the ordinary reals. Their digits commit
@@ -107,7 +107,7 @@ _locally_: you can compute low-order digits from a finite handful of terms, with
 have to approximate their way to a digit. Seeing this asymmetry so starkly is one
 of the framework's quiet pleasures.
 
-### 3. Complexity gets a memory-shaped ruler.
+### 3. Complexity gets a memory-shaped ruler
 
 In this model, the "hardness" of a number is the _size of its machine's state_ —
 how many coupled registers it needs to keep straight. Rationals need essentially
@@ -126,7 +126,7 @@ cheaper — smaller state, optimal bit-cost — than the classical series-engine
 π. And both are made tangible in the **`nam` interactive lab**, where you can
 watch these machines emit digits, fork, and refuse to lie about equality.
 
-### 4. Randomness might just be hidden determinism.
+### 4. Randomness might just be hidden determinism
 
 If every number is a deterministic machine, then "random" numbers are simply
 numbers whose _generator is inaccessible_ — hidden behind a one-way function
@@ -136,7 +136,7 @@ stance_, not a settled truth — it openly flags that it conflates distinct
 philosophical categories — but it is a genuinely thought-provoking way to organize
 the zoo of "unpredictable" numbers.
 
-### 5. Equality becomes honestly undecidable.
+### 5. Equality becomes honestly undecidable
 
 Perhaps the most philosophically bracing consequence: once a number is a
 non-halting machine, asking "are these two numbers _exactly_ equal?" becomes
